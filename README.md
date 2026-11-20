@@ -6,6 +6,7 @@
 [![npm: whiteflow-mcp](https://img.shields.io/npm/v/whiteflow-mcp?label=whiteflow-mcp&color=3b4fd9)](https://www.npmjs.com/package/whiteflow-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3b4fd9)](LICENSE)
 [![Live: whiteflow.org](https://img.shields.io/badge/live-whiteflow.org-3b4fd9)](https://whiteflow.org)
+[![M8ven Verified](https://m8ven.ai/badge/mcp/vishal4742-whiteflow-1in32b?variant=verified&v=fd430b56c490fd065db0ea37334d4d0f)](https://m8ven.ai/mcp/vishal4742-whiteflow-1in32b?s=readme)
 
 USDT payments for merchants on Whitechain. Customers pay no gas, and the money lands in the merchant's own wallet in the same transaction. **Capital** lets a merchant get paid early from future sales. Testnet only (Whitechain Sepolia, chain 1874).
 
